@@ -1,6 +1,6 @@
 package com.basics;
 
-public class P03BasicProgram2 {
+public class P04BasicProgram2 {
     static void main() {
         System.out.println("HI");
         System.out.println("HELLO");
