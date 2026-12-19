@@ -1,6 +1,6 @@
 package com.basics;
 
-public class PO2Basic {
+public class P02Basic {
 }
 
 /*  THIS PROGRAM IS COMPILED BUT NOT EXECUTED BECAUSE OF MAIN METHOD NOT FOUND IN PO2Basic*
