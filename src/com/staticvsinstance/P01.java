@@ -6,7 +6,7 @@ public class P01 {
 
     static void main() {
         System.out.println("main method started");
-        System.out.println(countryName);  // null
+        System.out.println(countryId);  // 0
         System.out.println(countryName); // null
         System.out.println("main method ended ");
     }
